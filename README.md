@@ -1,6 +1,6 @@
 # Neabl
 *Not Even an Actual BootLoader*
-It is not pretty, it is not effcient, but it works.
+It is not pretty, it is not efficient, but it works.
 
 ### Process
 Reads FAT16 from MBR entry 1 and finds /RAMDISK which is in the old binary CPIO format
